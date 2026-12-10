@@ -1,0 +1,22 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#315BFF"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="146" y1="108" x2="362" y2="404" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#11142A" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="#0C0F18"/>
+  <rect x="40" y="40" width="432" height="432" rx="102" fill="url(#bg)"/>
+  <rect x="40" y="40" width="432" height="432" rx="102" fill="url(#glass)"/>
+  <path d="M256 112L385 190V322L256 400L127 322V190L256 112Z" fill="white" fill-opacity="0.12" stroke="white" stroke-width="18" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M164 205L256 155L348 205L256 255L164 205Z" fill="white"/>
+  <path d="M164 218V306L246 351V263L164 218Z" fill="white" fill-opacity="0.78"/>
+  <path d="M348 218V306L266 351V263L348 218Z" fill="white" fill-opacity="0.55"/>
+</svg>

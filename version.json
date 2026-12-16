@@ -1,12 +1,15 @@
 {
   "version": "0.2.0",
   "downloadUrl": "https://wymyslobart-design.github.io/downloads/Nexus-Client-0.2.0-Windows-Installer.exe",
-  "publishedAt": "2026-12-16T16:00:00Z",
+  "publishedAt": "2026-12-16T16:10:00Z",
   "notes": [
+    "First launch opens with an animated PvP Update reveal listing every new feature.",
     "New PvP Hub with Sword, Crystal, SMP and Minimal HUD loadouts plus PvP server shortcuts.",
+    "Free Look on Left Alt is now enabled by default and included in the PvP loadouts.",
     "PvP-safe vanilla options and performance-ready Fabric 1.21.x instances in one click.",
     "Customisable launcher buttons: fill, shape, size, glow, uppercase labels and hover lift.",
     "Prestyled in-game HUD editor buttons and more PvP modules enabled by default for new installs.",
+    "Import accounts from 26 launcher families, banner and custom capes, and Premium styles.",
     "In-app update banner and desktop notification when a newer Nexus Client is published."
   ]
 }

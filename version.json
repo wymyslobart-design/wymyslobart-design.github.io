@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "downloadUrl": "https://wymyslobart-design.github.io/downloads/Nexus-Client-0.2.0-Windows-Installer.exe",
+  "publishedAt": "2026-12-16T16:00:00Z",
+  "notes": [
+    "New PvP Hub with Sword, Crystal, SMP and Minimal HUD loadouts plus PvP server shortcuts.",
+    "PvP-safe vanilla options and performance-ready Fabric 1.21.x instances in one click.",
+    "Customisable launcher buttons: fill, shape, size, glow, uppercase labels and hover lift.",
+    "Prestyled in-game HUD editor buttons and more PvP modules enabled by default for new installs.",
+    "In-app update banner and desktop notification when a newer Nexus Client is published."
+  ]
+}

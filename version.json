@@ -1,15 +1,14 @@
 {
-  "version": "0.2.0",
-  "downloadUrl": "https://wymyslobart-design.github.io/downloads/Nexus-Client-0.2.0-Windows-Installer.exe",
-  "publishedAt": "2026-12-16T16:10:00Z",
+  "version": "0.2.1",
+  "downloadUrl": "https://wymyslobart-design.github.io/downloads/Nexus-Client-0.2.1-Windows-Installer.exe",
+  "publishedAt": "2026-12-19T09:46:48Z",
   "notes": [
-    "First launch opens with an animated PvP Update reveal listing every new feature.",
-    "New PvP Hub with Sword, Crystal, SMP and Minimal HUD loadouts plus PvP server shortcuts.",
-    "Free Look on Left Alt is now enabled by default and included in the PvP loadouts.",
-    "PvP-safe vanilla options and performance-ready Fabric 1.21.x instances in one click.",
-    "Customisable launcher buttons: fill, shape, size, glow, uppercase labels and hover lift.",
-    "Prestyled in-game HUD editor buttons and more PvP modules enabled by default for new installs.",
-    "Import accounts from 26 launcher families, banner and custom capes, and Premium styles.",
-    "In-app update banner and desktop notification when a newer Nexus Client is published."
+    "Redesigned 38-module PvP HUD with smooth dark-glass cards, category accents, glow, animated values and staggered join animations.",
+    "New Compass, Combat Timer, Totem Pops and FPS Graph modules; existing HUD layouts migrate automatically.",
+    "Optional north-up Minimap and Waypoints (off by default): press B to save a waypoint and Shift+B to remove the nearest.",
+    "Waypoints are outlined in the world with a glowing wireframe box, beacon beam, name and distance plate, plus off-screen edge chips.",
+    "Free Look on Left Alt has a properly sized indicator and the launcher now always bundles the latest Minecraft 1.21.x HUD jar.",
+    "PvP Hub adds PvP HQ, Sharpness.gg and Hoplite alongside Hypixel, Minemen Club, PvP Legacy, BlocksMC and PikaNetwork.",
+    "Updated Sword (22), Crystal (20), SMP (20) and Minimal (5) HUD presets for the new modules."
   ]
 }

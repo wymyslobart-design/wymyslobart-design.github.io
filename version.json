@@ -1,14 +1,14 @@
 {
-  "version": "0.2.1",
-  "downloadUrl": "https://wymyslobart-design.github.io/downloads/Nexus-Client-0.2.1-Windows-Installer.exe",
-  "publishedAt": "2026-12-19T09:46:48Z",
+  "version": "0.2.2",
+  "downloadUrl": "https://wymyslobart-design.github.io/downloads/Nexus-Client-0.2.2-Windows-Installer.exe",
+  "publishedAt": "2026-12-20T00:00:00Z",
   "notes": [
-    "Redesigned 38-module PvP HUD with smooth dark-glass cards, category accents, glow, animated values and staggered join animations.",
-    "New Compass, Combat Timer, Totem Pops and FPS Graph modules; existing HUD layouts migrate automatically.",
-    "Optional north-up Minimap and Waypoints (off by default): press B to save a waypoint and Shift+B to remove the nearest.",
-    "Waypoints are outlined in the world with a glowing wireframe box, beacon beam, name and distance plate, plus off-screen edge chips.",
-    "Free Look on Left Alt has a properly sized indicator and the launcher now always bundles the latest Minecraft 1.21.x HUD jar.",
-    "PvP Hub adds PvP HQ, Sharpness.gg and Hoplite alongside Hypixel, Minemen Club, PvP Legacy, BlocksMC and PikaNetwork.",
-    "Updated Sword (22), Crystal (20), SMP (20) and Minimal (5) HUD presets for the new modules."
+    "The 38-module glass HUD now starts 20% smaller so more of the fight stays visible.",
+    "The Right Shift editor header adds global SIZE and ALPHA controls that scale the whole HUD at once.",
+    "Refined glass cards: layered shadows, a brighter accent edge and a softer rail glow.",
+    "Fixed overlay scaling so the crosshair, Free Look indicator and lyrics stay centered at every HUD size.",
+    "Per-module scale, opacity, colour, style and in-place Layout Mode still work on top of the global settings.",
+    "Existing configs keep their enabled modules and positions; the new global size applies automatically.",
+    "Minimap, waypoint outlines, PvP loadouts and the launcher-bundled 1.21.x HUD jar are unchanged."
   ]
 }

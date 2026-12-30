@@ -1,14 +1,14 @@
 {
-  "version": "0.2.2",
-  "downloadUrl": "https://wymyslobart-design.github.io/downloads/Nexus-Client-0.2.2-Windows-Installer.exe",
-  "publishedAt": "2026-12-20T00:00:00Z",
+  "version": "0.2.3",
+  "downloadUrl": "https://wymyslobart-design.github.io/downloads/Nexus-Client-0.2.3-Windows-Installer.exe",
+  "publishedAt": "2026-12-30T00:00:00Z",
   "notes": [
-    "The 38-module glass HUD now starts 20% smaller so more of the fight stays visible.",
-    "The Right Shift editor header adds global SIZE and ALPHA controls that scale the whole HUD at once.",
-    "Refined glass cards: layered shadows, a brighter accent edge and a softer rail glow.",
-    "Fixed overlay scaling so the crosshair, Free Look indicator and lyrics stay centered at every HUD size.",
-    "Per-module scale, opacity, colour, style and in-place Layout Mode still work on top of the global settings.",
-    "Existing configs keep their enabled modules and positions; the new global size applies automatically.",
-    "Minimap, waypoint outlines, PvP loadouts and the launcher-bundled 1.21.x HUD jar are unchanged."
+    "New premium Liquid Glass visual style with flowing prismatic light, frosted panes and specular edges across the launcher.",
+    "New Liquid Glass button fill: refractive glass with a prism highlight and hovering sheen, joining gradient, solid, glass and outline fills.",
+    "HUD editor header adds a CLASSIC / LIQUID card style toggle: every card can switch live to frosted Liquid Glass with prismatic rims, specular highlights and translucent depth.",
+    "The custom crosshair module is removed so Minecraft's vanilla crosshair returns and the centre of the screen stays clean; 37 HUD modules remain.",
+    "Global SIZE and ALPHA controls, per-module scale, opacity and colour, in-place Layout Mode, optional Minimap and waypoint outlines are unchanged.",
+    "Performance mode keeps the Liquid Glass look with static light and no blur, so it stays fast by default.",
+    "Free Look, Motion Blur, PvP loadouts, the launcher-bundled 1.21.x HUD jar and the hosted update manifest keep working as before."
   ]
 }
